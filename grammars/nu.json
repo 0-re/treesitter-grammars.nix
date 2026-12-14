@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/nushell/tree-sitter-nu",
-  "rev": "5a5f9c25f9c356f703a637bb3658248a29713684",
-  "sha256": "sha256-7Yj4AypDPq8HpJ8iQWMicYZIKneB4AACzivPXLMJGiE=",
+  "rev": "99817023fe9be1c56d1723112b757a9aa6217f3c",
+  "sha256": "sha256-2IU+uG6ES0o1z1GoJpQXq8iXhnzKQWZpjWvoWcDN210=",
   "fetchLFS": false,
   "fetchSubmodules": false,
   "deepClone": false,
