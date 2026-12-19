@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/vrischmann/tree-sitter-templ",
-  "rev": "825362ec1c6974e5403bf1a9f8773a6ad1ecd492",
-  "sha256": "sha256-q74eFEyV1nghyLNnHFMfFXaiMjtvx/E77etqIR3Mnw4=",
+  "rev": "2121fb047a93c1778d5786a4bf4107780839e1c5",
+  "sha256": "sha256-rwbAzH8BeDO46EJT0Dd54mNccHSJcEEf0gd+rvebc88=",
   "fetchLFS": false,
   "fetchSubmodules": false,
   "deepClone": false,
