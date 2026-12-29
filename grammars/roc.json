@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/faldor20/tree-sitter-roc",
-  "rev": "dbff3e8d78c7c2defd727188466fc91d4ee61ca8",
-  "sha256": "sha256-QKH2vCKsMoJ389sPXB6afrV+h6izqmYstRAFpzlWVR4=",
+  "rev": "49c5144fee5689d1794c009e219597a154c15c54",
+  "sha256": "sha256-5w1VsCdpZjK2k1xOsrUP7r8cVvTHITOb9kjHxb36tx8=",
   "fetchLFS": false,
   "fetchSubmodules": false,
   "deepClone": false,
