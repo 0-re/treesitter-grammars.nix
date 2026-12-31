@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/tree-sitter-grammars/tree-sitter-zig",
-  "rev": "1cd0cd79b3a55404850df13f1f21ef7b304da95f",
-  "sha256": "sha256-JCx7e8/cxIudkdUUPVIaw0FepNyVw7EPtk1ewgRTWIo=",
+  "rev": "6cf5c45cdfeaf7cb2691fb35927b4794380ae1f6",
+  "sha256": "sha256-NBHByY7v3ESDbaoeHI9w5yDW3w9ga63MulDlLs87zH8=",
   "fetchLFS": false,
   "fetchSubmodules": false,
   "deepClone": false,
