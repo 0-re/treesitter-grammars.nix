@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/MichaHoffmann/tree-sitter-hcl",
-  "rev": "9c8e6739c93bc061538b7b5d47bd962d1cf0ff4b",
-  "sha256": "sha256-W4tP2/lPFJ9NIl/VbVKD+De3tuC4ZEkNGjUFTSBDmnc=",
+  "rev": "ab500d33245a48ddd76a95e75877c26711d31120",
+  "sha256": "sha256-MsV1A83ZlLYmTMTSu7gu3/K3qMuVBJHnagRvPLyu2PE=",
   "fetchLFS": false,
   "fetchSubmodules": false,
   "deepClone": false,
