@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/DerekStride/tree-sitter-sql",
-  "rev": "bf064330f2568ffbc963c942f3fe0e4cc06b21b8",
-  "sha256": "sha256-3S20ZHfNkCERpKMXIrszAqvhQ0CqOkcW/87AKhvVgLg=",
+  "rev": "fc7cb66c8e656c79275927596f3f116c8d537521",
+  "sha256": "sha256-WAt8fKcx8lv1DePI0mGucqgA4Vo9Ua1dxV5A+/7G/iw=",
   "fetchLFS": false,
   "fetchSubmodules": false,
   "deepClone": false,
