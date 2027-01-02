@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/nix-community/tree-sitter-nix",
-  "rev": "a122db16a4d7886c838f5ecc2183d38e35fdb921",
-  "sha256": "sha256-qd/9fB/oNGaf1svwaH+2Q9OSEzgCNArCNRL2W26X418=",
+  "rev": "962f63aa00c60182c666d2c5375b9950c740bc45",
+  "sha256": "sha256-cqq9QEP8rQQ5FfEwnwR6BSSGHamzDNFLyspM8E52Qjg=",
   "fetchLFS": false,
   "fetchSubmodules": false,
   "deepClone": false,
